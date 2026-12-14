@@ -1,0 +1,11 @@
+{
+    "name": "Biolinks",
+    "alias": "biolinks",
+    "description": "",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Biolinks\\Providers\\BiolinksServiceProvider"
+    ],
+    "files": []
+}

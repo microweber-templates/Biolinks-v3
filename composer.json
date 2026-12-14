@@ -1,0 +1,36 @@
+{
+    "name": "microweber-templates/biolinks",
+    "description": "",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": ["website", "cms", "template", "portfolio", "bio", "services" , "business"],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Templates\\Biolinks\\": "",
+            "Templates\\Biolinks\\Database\\Factories\\": "database/factories/",
+            "Templates\\Biolinks\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Templates\\Biolinks\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "preview_url": "https://templates.microweber.com/biolinks/public"
+    },
+    "target-dir": "Biolinks"
+}
