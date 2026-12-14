@@ -8,14 +8,22 @@
             "email": "info@microweber.com"
         }
     ],
-    "keywords": ["website", "cms", "template", "portfolio", "bio", "services" , "business"],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "portfolio",
+        "bio",
+        "services",
+        "business"
+    ],
     "extra": {
         "laravel": {
             "providers": [],
-            "aliases": {
-
-            }
-        }
+            "aliases": {}
+        },
+        "preview_url": "https://templates.microweber.com/biolinks/public",
+        "target-dir": "Biolinks"
     },
     "autoload": {
         "psr-4": {
@@ -29,8 +37,5 @@
             "Templates\\Biolinks\\Tests\\": "tests/"
         }
     },
-    "extra": {
-        "preview_url": "https://templates.microweber.com/biolinks/public"
-    },
-    "target-dir": "Biolinks"
+    "license": "MIT"
 }
