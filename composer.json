@@ -22,7 +22,7 @@
             "providers": [],
             "aliases": {}
         },
-        "preview_url": "https://templates.microweber.com/biolinks/public",
+        "preview_url": "https://biolinks.sites.microweber.page",
         "target-dir": "Biolinks"
     },
     "autoload": {
